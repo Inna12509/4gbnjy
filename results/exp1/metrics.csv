@@ -1,0 +1,4 @@
+file,method,kernel_size,min_line_height,otsu_threshold,line_count,mse,psnr,ssim,elapsed_sec
+text_01.png,otsu_morph,3,10,158.0,5,59341.78,0.4,-0.0433,0.00582
+text_02.png,otsu_morph,3,10,158.0,7,59372.86,0.39,-0.0396,0.0021
+text_03.png,otsu_morph,3,10,157.0,4,59454.62,0.39,-0.036,0.0017
